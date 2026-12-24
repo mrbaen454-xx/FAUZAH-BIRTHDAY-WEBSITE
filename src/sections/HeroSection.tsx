@@ -70,7 +70,7 @@ export function HeroSection({
             variants={staggerItem}
             className="text-overline text-secondary"
           >
-            HARI ISTIMEWA · 26 DESEMBER 2026
+            HAPPY BIRTHDAY · 26 DESEMBER 2026
           </motion.p>
 
           <motion.h1
@@ -78,9 +78,9 @@ export function HeroSection({
             variants={cinematicTextReveal}
             className="text-display-xl mt-4 text-foreground"
           >
-            Hari yang Dibuat
+            A Day Made
             <br />
-            <span className="italic text-secondary">Khusus Untukmu.</span>
+            <span className="italic text-secondary">Just For You.</span>
           </motion.h1>
 
           <motion.div
