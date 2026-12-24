@@ -1,0 +1,95 @@
+@import "tailwindcss";
+@import "./tokens.css";
+@import "./typography.css";
+
+@layer base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    color-scheme: dark;
+  }
+
+  body {
+    margin: 0;
+    height: 100dvh;
+    width: 100%;
+    overflow: hidden;
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-size: 1rem;
+    line-height: 1.75;
+    overflow-wrap: break-word;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    color: var(--color-foreground);
+  }
+
+  img,
+  picture,
+  svg,
+  video {
+    display: block;
+    max-width: 100%;
+  }
+
+  ::selection {
+    background-color: var(--color-secondary);
+    color: var(--color-background);
+  }
+
+  :focus-visible {
+    outline: 1.5px solid var(--color-secondary);
+    outline-offset: 3px;
+  }
+
+  /* Subtle dark scrollbar for internal section scrolling */
+  .editorial-scroll {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(198, 167, 123, 0.25) transparent;
+  }
+
+  .editorial-scroll::-webkit-scrollbar {
+    width: 5px;
+  }
+
+  .editorial-scroll::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  .editorial-scroll::-webkit-scrollbar-thumb {
+    background-color: rgba(198, 167, 123, 0.25);
+    border-radius: 9999px;
+  }
+
+  @keyframes fadeTrail {
+    0% {
+      opacity: 0.55;
+      transform: translate(-50%, -50%) scale(1);
+    }
+    100% {
+      opacity: 0;
+      transform: translate(-50%, -25%) scale(0.35);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}

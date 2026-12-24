@@ -1,0 +1,109 @@
+/* ==========================================================================
+   Typography & Editorial Utilities — Romantic Editorial
+   ========================================================================== */
+
+@layer components {
+  /* Display Scale (Cormorant Garamond) */
+  .text-display-xl {
+    font-family: var(--font-display);
+    font-size: clamp(2.125rem, 7.5vw, 5.25rem);
+    font-weight: 400;
+    line-height: 1.06;
+    letter-spacing: -0.02em;
+  }
+
+  .text-display-lg {
+    font-family: var(--font-display);
+    font-size: clamp(1.875rem, 5.5vw, 4rem);
+    font-weight: 400;
+    line-height: 1.1;
+    letter-spacing: -0.015em;
+  }
+
+  .text-h1 {
+    font-family: var(--font-display);
+    font-size: clamp(1.625rem, 4.2vw, 3rem);
+    font-weight: 500;
+    line-height: 1.16;
+    letter-spacing: -0.01em;
+  }
+
+  .text-h2 {
+    font-family: var(--font-display);
+    font-size: clamp(1.375rem, 3vw, 2.25rem);
+    font-weight: 500;
+    line-height: 1.22;
+    letter-spacing: -0.005em;
+  }
+
+  .text-h3 {
+    font-family: var(--font-display);
+    font-size: clamp(1.25rem, 2.2vw, 1.75rem);
+    font-weight: 500;
+    line-height: 1.28;
+    letter-spacing: 0;
+  }
+
+  /* Body & UI Scale (Manrope) */
+  .text-body-lg {
+    font-family: var(--font-sans);
+    font-size: clamp(0.9375rem, 1.4vw, 1.1875rem);
+    font-weight: 400;
+    line-height: 1.75;
+    letter-spacing: 0;
+  }
+
+  .text-body {
+    font-family: var(--font-sans);
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.75;
+    letter-spacing: 0;
+  }
+
+  .text-body-sm {
+    font-family: var(--font-sans);
+    font-size: 0.875rem;
+    font-weight: 400;
+    line-height: 1.65;
+    letter-spacing: 0.005em;
+  }
+
+  .text-caption {
+    font-family: var(--font-sans);
+    font-size: 0.8125rem;
+    font-weight: 400;
+    line-height: 1.5;
+    letter-spacing: 0.01em;
+    color: var(--color-muted-foreground);
+  }
+
+  .text-overline {
+    font-family: var(--font-sans);
+    font-size: 0.75rem;
+    font-weight: 500;
+    line-height: 1.4;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--color-muted-foreground);
+  }
+
+  /* Layout & Editorial Helpers */
+  .editorial-container {
+    width: 100%;
+    max-width: var(--container-max);
+    margin-inline: auto;
+    padding-inline: var(--page-padding-x);
+  }
+
+  .editorial-reading {
+    max-width: var(--reading-max);
+  }
+
+  .editorial-divider {
+    height: 1px;
+    width: 100%;
+    background-color: var(--color-border);
+    border: 0;
+  }
+}

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="8" fill="#111013" />
+  <rect x="4" y="4" width="56" height="56" rx="5" stroke="#C6A77B" stroke-opacity="0.45" stroke-width="1" />
+  <text
+    x="32"
+    y="42"
+    text-anchor="middle"
+    fill="#F3EDE5"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-size="32"
+    font-style="italic"
+    font-weight="400"
+  >
+    F
+  </text>
+</svg>

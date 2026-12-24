@@ -1,0 +1,111 @@
+/* ==========================================================================
+   Design Tokens — Dark Romantic Editorial (Cinematic Love Story)
+   ========================================================================== */
+
+:root {
+  /* Core Dark Romantic Palette */
+  --palette-midnight-black: #111013;
+  --palette-dark-charcoal: #1d191d;
+  --palette-dark-burgundy: #38212b;
+  --palette-champagne-gold: #c6a77b;
+  --palette-soft-ivory: #f3ede5;
+  --palette-muted-silver: #a69ba1;
+  --palette-dark-border: #2c252b;
+
+  /* Semantic Color Tokens */
+  --color-background: var(--palette-midnight-black);
+  --color-foreground: var(--palette-soft-ivory);
+  --color-primary: var(--palette-dark-burgundy);
+  --color-primary-foreground: var(--palette-soft-ivory);
+  --color-secondary: var(--palette-champagne-gold);
+  --color-secondary-foreground: var(--palette-midnight-black);
+  --color-muted: var(--palette-muted-silver);
+  --color-muted-foreground: var(--palette-muted-silver);
+  --color-surface: var(--palette-dark-charcoal);
+  --color-surface-elevated: #241f24;
+  --color-border: var(--palette-dark-border);
+  --color-accent: var(--palette-champagne-gold);
+  --color-accent-soft: var(--palette-dark-burgundy);
+
+  /* Typography Families */
+  --font-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Spacing Scale (Base 4px / 8px) */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+  --space-32: 8rem;
+
+  /* Layout & Container Tokens */
+  --container-max: 75rem;
+  --content-max: 64rem;
+  --reading-max: 40rem;
+  --page-padding-x: clamp(1.25rem, 4vw, 3rem);
+  --section-space-sm: clamp(3.5rem, 6vw, 5rem);
+  --section-space-md: clamp(5rem, 8vw, 7.5rem);
+  --section-space-lg: clamp(6.5rem, 10vw, 9.5rem);
+  --grid-gap-sm: 1.5rem;
+  --grid-gap-md: 2rem;
+  --grid-gap-lg: 3rem;
+
+  /* Radius (Clean & Minimal) */
+  --radius-none: 0px;
+  --radius-xs: 0.125rem;
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-pill: 9999px;
+
+  /* Cinematic Dark Shadows */
+  --shadow-subtle: 0 8px 28px -8px rgba(0, 0, 0, 0.45);
+  --shadow-soft: 0 18px 46px -14px rgba(0, 0, 0, 0.6);
+  --shadow-editorial: 0 28px 64px -18px rgba(0, 0, 0, 0.75);
+
+  /* Motion Timing */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 240ms;
+  --duration-base: 500ms;
+  --duration-slow: 800ms;
+}
+
+/* Tailwind CSS v4 Theme Mapping */
+@theme {
+  --color-background: #111013;
+  --color-foreground: #f3ede5;
+  --color-primary: #38212b;
+  --color-primary-foreground: #f3ede5;
+  --color-secondary: #c6a77b;
+  --color-secondary-foreground: #111013;
+  --color-muted: #a69ba1;
+  --color-muted-foreground: #a69ba1;
+  --color-surface: #1d191d;
+  --color-border: #2c252b;
+  --color-accent: #c6a77b;
+
+  --font-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  --breakpoint-sm: 40rem;
+  --breakpoint-md: 48rem;
+  --breakpoint-lg: 64rem;
+  --breakpoint-xl: 80rem;
+
+  --container-container: 75rem;
+  --container-content: 64rem;
+  --container-reading: 40rem;
+
+  --radius-xs: 0.125rem;
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+
+  --shadow-subtle: 0 8px 28px -8px rgba(0, 0, 0, 0.45);
+  --shadow-soft: 0 18px 46px -14px rgba(0, 0, 0, 0.6);
+  --shadow-editorial: 0 28px 64px -18px rgba(0, 0, 0, 0.75);
+}
