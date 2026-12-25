@@ -12,8 +12,8 @@ export function FilmTexture({
       aria-hidden="true"
       className={`pointer-events-none absolute inset-0 overflow-hidden select-none ${className}`}
     >
-      {/* Very subtle CSS SVG grain */}
-      <svg className="h-full w-full opacity-[0.035]">
+      {/* Subtle crisp editorial film grain */}
+      <svg className="h-full w-full opacity-[0.045]">
         <filter id="editorial-film-grain">
           <feTurbulence
             type="fractalNoise"
@@ -30,14 +30,14 @@ export function FilmTexture({
           <div
             style={{
               background:
-                'radial-gradient(circle at 12% 18%, rgba(198, 167, 123, 0.08) 0%, rgba(17, 16, 19, 0) 52%)',
+                'radial-gradient(circle at 12% 18%, rgba(198, 167, 123, 0.14) 0%, rgba(17, 16, 19, 0) 52%)',
             }}
             className="absolute inset-0"
           />
           <div
             style={{
               background:
-                'radial-gradient(circle at 88% 64%, rgba(56, 33, 43, 0.22) 0%, rgba(17, 16, 19, 0) 55%)',
+                'radial-gradient(circle at 88% 64%, rgba(94, 35, 46, 0.34) 0%, rgba(17, 16, 19, 0) 55%)',
             }}
             className="absolute inset-0"
           />

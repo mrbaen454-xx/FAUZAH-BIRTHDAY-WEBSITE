@@ -20,7 +20,7 @@ export function IntroductionSection() {
     <section
       id="introduction"
       aria-labelledby="introduction-heading"
-      className="relative flex min-h-full items-center overflow-hidden bg-background py-14 sm:py-20 lg:py-24"
+      className="relative flex min-h-full items-center overflow-hidden bg-background pt-18 pb-12 sm:py-20 lg:py-24"
     >
       <BotanicalDecoration glowPosition="bottom-left" />
       <ShimmerGlow tone="burgundy" position="center" />
@@ -38,7 +38,7 @@ export function IntroductionSection() {
           variants={softReveal}
           initial="hidden"
           animate="visible"
-          className="relative rounded-xs border border-secondary/25 bg-surface/75 px-6 py-10 shadow-editorial backdrop-blur-[2px] sm:px-12 sm:py-14 lg:px-16 lg:py-18"
+          className="relative rounded-xs border border-secondary/45 bg-surface/85 px-6 py-9 shadow-[0_24px_60px_-14px_rgba(0,0,0,0.85),0_0_28px_-8px_rgba(198,167,123,0.18)] backdrop-blur-[2px] sm:px-12 sm:py-14 lg:px-16 lg:py-18"
         >
           <LuxuryCardFrame />
 
@@ -46,26 +46,26 @@ export function IntroductionSection() {
             variants={staggerContainer}
             initial="hidden"
             animate="visible"
-            className="relative z-10 grid grid-cols-1 gap-8 lg:grid-cols-12 lg:gap-12"
+            className="relative z-10 grid grid-cols-1 gap-7 lg:grid-cols-12 lg:gap-12"
           >
             {/* Left Editorial Seal & Chapter Info */}
             <motion.div
               variants={staggerItem}
-              className="flex flex-col justify-between border-b border-secondary/15 pb-6 lg:col-span-4 lg:border-r lg:border-b-0 lg:pr-10 lg:pb-0"
+              className="flex flex-wrap items-center justify-between gap-4 border-b border-secondary/15 pb-5 lg:col-span-4 lg:flex-col lg:items-start lg:justify-between lg:border-r lg:border-b-0 lg:pr-10 lg:pb-0"
             >
               <div>
                 <p className="text-overline text-secondary">
                   SEBUAH CATATAN UNTUKMU
                 </p>
-                <p className="text-caption mt-2">01 / Pengantar</p>
+                <p className="text-caption mt-1.5">01 / Pengantar</p>
               </div>
 
-              <div className="mt-8 hidden items-center gap-4 lg:flex">
-                <div className="flex h-16 w-16 items-center justify-center rounded-full border border-secondary/40 bg-primary/50 font-display text-2xl italic text-secondary shadow-subtle">
+              <div className="flex items-center gap-3.5 lg:mt-8 lg:gap-4">
+                <div className="flex h-11 w-11 items-center justify-center rounded-full border border-secondary/40 bg-primary/50 font-display text-lg italic text-secondary shadow-subtle sm:h-14 sm:w-14 sm:text-xl lg:h-16 lg:w-16 lg:text-2xl">
                   FL
                 </div>
                 <div>
-                  <p className="text-overline text-[0.6875rem] text-foreground/85">
+                  <p className="text-overline text-[0.65rem] text-foreground/85 sm:text-[0.6875rem]">
                     Fauzah Lathifha
                   </p>
                   <p className="text-caption text-[0.75rem]">
@@ -82,8 +82,8 @@ export function IntroductionSection() {
                 variants={cinematicTextReveal}
                 className="text-h1 max-w-xl text-foreground"
               >
-                Ada seseorang yang membuat
-                <br />
+                Ada seseorang yang membuat{' '}
+                <br className="hidden sm:inline" />
                 hari-hari biasa terasa istimewa.
               </motion.h2>
 

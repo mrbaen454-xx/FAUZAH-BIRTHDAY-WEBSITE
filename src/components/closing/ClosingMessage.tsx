@@ -24,7 +24,7 @@ export function ClosingMessage({
       viewport={EDITORIAL_VIEWPORT}
       className="space-y-6"
     >
-      <div className="editorial-reading space-y-5 text-body-lg text-foreground/90">
+      <div className="editorial-reading space-y-4 text-body-lg text-foreground/90 sm:space-y-5">
         {messages.map((line, index) => {
           const isEmphasisLine = index >= messages.length - 2
           return (
@@ -33,7 +33,7 @@ export function ClosingMessage({
               variants={staggerItem}
               className={
                 isEmphasisLine
-                  ? 'font-display text-2xl italic text-secondary sm:text-[1.75rem]'
+                  ? 'font-display text-2xl italic leading-snug text-secondary sm:text-[1.75rem]'
                   : undefined
               }
             >

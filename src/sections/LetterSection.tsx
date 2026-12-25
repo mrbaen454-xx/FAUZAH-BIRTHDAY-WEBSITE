@@ -31,7 +31,7 @@ export function LetterSection() {
     <section
       id="letter"
       aria-labelledby="letter-heading"
-      className="relative min-h-full overflow-hidden bg-background py-14 sm:py-20 lg:py-24"
+      className="relative min-h-full overflow-hidden bg-background pt-18 pb-14 sm:py-20 lg:py-24"
     >
       <BotanicalDecoration glowPosition="center" />
       <ShimmerGlow tone="burgundy" position="top-left" />
@@ -49,7 +49,7 @@ export function LetterSection() {
           variants={staggerContainer}
           initial="hidden"
           animate="visible"
-          className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:gap-12"
+          className="grid grid-cols-1 gap-6 sm:gap-8 lg:grid-cols-12 lg:gap-12"
         >
           <motion.div variants={staggerItem} className="lg:col-span-4">
             <p className="text-overline text-secondary">
@@ -93,7 +93,7 @@ export function LetterSection() {
               initial="hidden"
               animate="visible"
               aria-label="Surat ulang tahun pribadi dari Abang untuk Fauzah Lathifha"
-              className="relative mx-auto mt-10 max-w-3xl overflow-hidden rounded-xs border border-secondary/30 bg-surface px-5 py-9 shadow-editorial sm:mt-16 sm:px-14 sm:py-16 lg:mt-20 lg:px-20 lg:py-20"
+              className="relative mx-auto mt-10 max-w-3xl overflow-hidden rounded-xs border border-secondary/45 bg-surface px-6 py-10 shadow-[0_24px_60px_-14px_rgba(0,0,0,0.85),0_0_28px_-8px_rgba(198,167,123,0.18)] sm:mt-16 sm:px-14 sm:py-16 lg:mt-20 lg:px-20 lg:py-20"
             >
               <FilmTexture />
               <LuxuryCardFrame />
@@ -115,7 +115,7 @@ export function LetterSection() {
               </header>
 
               {/* Letter Body */}
-              <div className="relative z-10 mx-auto mt-10 max-w-[38rem] space-y-6 sm:mt-12 sm:space-y-7">
+              <div className="relative z-10 mx-auto mt-8 max-w-[38rem] space-y-5 sm:mt-12 sm:space-y-7">
                 {BIRTHDAY_LETTER.paragraphs.map((paragraph) => {
                   if (paragraph.emphasis === 'lead') {
                     return (
@@ -125,7 +125,7 @@ export function LetterSection() {
                         initial="hidden"
                         whileInView="visible"
                         viewport={PARAGRAPH_VIEWPORT}
-                        className="pt-4 font-display text-[1.375rem] font-semibold leading-[1.6] text-foreground first:pt-0 sm:text-[1.5rem]"
+                        className="pt-3 font-display text-[1.25rem] font-semibold leading-[1.58] text-pretty text-foreground first:pt-0 sm:pt-4 sm:text-[1.5rem] sm:leading-[1.6]"
                       >
                         {paragraph.text}
                       </motion.p>
@@ -140,7 +140,7 @@ export function LetterSection() {
                         initial="hidden"
                         whileInView="visible"
                         viewport={PARAGRAPH_VIEWPORT}
-                        className="font-display text-[1.5rem] italic leading-[1.6] text-secondary sm:text-[1.6875rem]"
+                        className="font-display text-[1.375rem] italic leading-[1.6] text-secondary sm:text-[1.6875rem]"
                       >
                         {paragraph.text}
                       </motion.p>
@@ -154,7 +154,7 @@ export function LetterSection() {
                       initial="hidden"
                       whileInView="visible"
                       viewport={PARAGRAPH_VIEWPORT}
-                      className="font-display text-[1.125rem] font-normal leading-[1.8] text-foreground/90 sm:text-[1.375rem] sm:leading-[1.82]"
+                      className="font-display text-[1.125rem] font-normal leading-[1.78] text-pretty text-foreground/90 sm:text-[1.375rem] sm:leading-[1.82]"
                     >
                       {paragraph.text}
                     </motion.p>

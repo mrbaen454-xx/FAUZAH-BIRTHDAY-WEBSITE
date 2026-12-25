@@ -29,7 +29,7 @@ export function PageNavigation({
   return (
     <nav
       aria-label="Navigasi halaman cerita"
-      className="fixed inset-x-0 bottom-0 z-40 border-t border-border/80 bg-background/95 pb-[env(safe-area-inset-bottom)] backdrop-blur-md"
+      className="fixed inset-x-0 bottom-0 z-40 border-t border-secondary/30 bg-background/95 pb-[env(safe-area-inset-bottom)] shadow-[0_-8px_30px_-12px_rgba(0,0,0,0.8)] backdrop-blur-md"
     >
       <div className="editorial-container flex h-16 items-center justify-between gap-2 sm:h-[4.5rem] sm:gap-4">
         {/* Left slot: Previous (circle icon on mobile, text on desktop) */}

@@ -22,7 +22,7 @@ export function WishItem({ wish, columnClassName }: WishItemProps) {
         viewport={EDITORIAL_VIEWPORT}
         transition={{ duration: 0.9, ease: EDITORIAL_EASE }}
         style={{ transformOrigin: 'left center' }}
-        className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-secondary/45 via-border to-transparent"
+        className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-secondary/75 via-secondary/35 to-transparent"
       />
 
       <motion.div
@@ -35,11 +35,11 @@ export function WishItem({ wish, columnClassName }: WishItemProps) {
         <div className={columnClassName}>
           <motion.div
             variants={staggerItem}
-            className="flex flex-wrap items-baseline gap-3 sm:gap-5"
+            className="flex flex-wrap items-center gap-x-3.5 gap-y-1 sm:gap-x-5"
           >
             <span
               aria-hidden="true"
-              className="font-display text-4xl font-normal leading-none text-secondary/45 sm:text-6xl"
+              className="font-display text-4xl font-normal leading-none text-secondary/45 sm:text-5xl lg:text-6xl"
             >
               {wish.number}
             </span>
@@ -50,14 +50,14 @@ export function WishItem({ wish, columnClassName }: WishItemProps) {
 
           <motion.h3
             variants={staggerItem}
-            className="text-h2 mt-5 text-foreground"
+            className="text-h2 mt-4 text-foreground sm:mt-5"
           >
             {wish.title}
           </motion.h3>
 
           <motion.p
             variants={staggerItem}
-            className="text-body-lg editorial-reading mt-4 text-foreground/85"
+            className="text-body-lg editorial-reading mt-3.5 text-foreground/85 sm:mt-4"
           >
             {wish.message}
           </motion.p>

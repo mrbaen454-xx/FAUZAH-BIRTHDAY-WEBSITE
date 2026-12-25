@@ -33,7 +33,7 @@ export function WishesSection() {
     <section
       id="wishes"
       aria-labelledby="wishes-heading"
-      className="relative overflow-hidden bg-background py-14 sm:py-20 lg:py-24"
+      className="relative overflow-hidden bg-background pt-18 pb-14 sm:py-20 lg:py-24"
     >
       <BotanicalDecoration glowPosition="center" />
       <ShimmerGlow tone="burgundy" position="top-left" />
@@ -88,7 +88,7 @@ export function WishesSection() {
             initial="hidden"
             whileInView="visible"
             viewport={EDITORIAL_VIEWPORT}
-            className="relative mt-12 overflow-hidden rounded-xs border border-secondary/35 bg-primary/65 p-6 shadow-editorial sm:mt-18 sm:p-12 lg:mt-20 lg:p-16"
+            className="relative mt-10 overflow-hidden rounded-xs border border-secondary/50 bg-primary/70 p-7 shadow-[0_24px_60px_-14px_rgba(0,0,0,0.85),0_0_28px_-8px_rgba(198,167,123,0.2)] sm:mt-16 sm:p-12 lg:mt-20 lg:p-16"
           >
             <LuxuryCardFrame />
             <div className="relative z-10 grid grid-cols-1 items-start gap-6 lg:grid-cols-12 lg:gap-12">
@@ -140,7 +140,7 @@ export function WishesSection() {
             initial="hidden"
             whileInView="visible"
             viewport={EDITORIAL_VIEWPORT}
-            className="relative mt-6 overflow-hidden rounded-xs border border-secondary/35 bg-primary px-5 py-12 text-center shadow-editorial sm:px-12 sm:py-20 lg:px-20 lg:py-24"
+            className="relative mt-6 overflow-hidden rounded-xs border border-secondary/50 bg-primary px-6 py-12 text-center shadow-[0_24px_60px_-14px_rgba(0,0,0,0.85),0_0_28px_-8px_rgba(198,167,123,0.2)] sm:px-12 sm:py-20 lg:px-20 lg:py-24"
           >
             <LuxuryCardFrame />
             <ShimmerGlow tone="gold" position="center" />

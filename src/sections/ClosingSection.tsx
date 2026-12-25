@@ -30,7 +30,7 @@ export function ClosingSection() {
     <section
       id="closing"
       aria-labelledby="closing-heading"
-      className="relative overflow-hidden bg-background pt-12 sm:pt-16 lg:pt-20"
+      className="relative overflow-hidden bg-background pt-18 sm:pt-20 lg:pt-24"
     >
       <BotanicalDecoration glowPosition="center" />
       <ShimmerGlow tone="gold" position="top-left" />
@@ -42,12 +42,12 @@ export function ClosingSection() {
       <GoldenParticles density="medium" className="z-20" />
 
       {/* Part A: Emotional Transition */}
-      <div className="editorial-container relative z-10 pb-12 sm:pb-16 lg:pb-20">
+      <div className="editorial-container relative z-10 pb-10 sm:pb-16 lg:pb-20">
         <motion.div
           variants={staggerContainer}
           initial="hidden"
           animate="visible"
-          className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:gap-12"
+          className="grid grid-cols-1 gap-6 sm:gap-8 lg:grid-cols-12 lg:gap-12"
         >
           <motion.div variants={staggerItem} className="lg:col-span-4">
             <p className="text-overline text-secondary">
@@ -90,9 +90,9 @@ export function ClosingSection() {
                 className="lg:col-span-5"
               >
                 <figure className="mx-auto w-full max-w-[17rem] sm:max-w-md lg:max-w-none">
-                  <div className="relative rounded-xs border border-secondary/35 bg-background/40 p-2.5 shadow-editorial sm:p-4">
+                  <div className="relative rounded-xs border border-secondary/55 bg-background/40 p-2.5 shadow-[0_24px_60px_-14px_rgba(0,0,0,0.85),0_0_28px_-8px_rgba(198,167,123,0.22)] sm:p-4">
                     <LuxuryCardFrame doubleBorder={false} />
-                    <div className="relative aspect-[3/4] w-full overflow-hidden border border-secondary/25 bg-background/60">
+                    <div className="relative aspect-[3/4] w-full overflow-hidden border border-secondary/40 bg-background/60">
                     {!imageError ? (
                       <img
                         src={closingPhoto.image}
@@ -181,11 +181,11 @@ export function ClosingSection() {
             <div className="mb-8">
               <BotanicalDecoration showFloralDivider />
             </div>
-            <div className="flex flex-col items-start justify-between gap-3 border-t border-secondary/20 pt-8 sm:flex-row sm:items-center">
-              <span className="text-overline text-[0.6875rem] text-secondary/85">
+            <div className="flex flex-col items-start justify-between gap-2 border-t border-secondary/20 pt-7 sm:flex-row sm:items-center sm:pt-8">
+              <span className="text-overline text-[0.65rem] text-secondary/85 sm:text-[0.6875rem]">
                 {CLOSING_CONTENT.dateLabel}
               </span>
-              <span className="text-overline text-[0.6875rem] text-foreground/80">
+              <span className="text-overline text-[0.65rem] leading-relaxed text-foreground/80 sm:text-[0.6875rem]">
                 {CLOSING_CONTENT.finalGreeting}
               </span>
             </div>

@@ -27,7 +27,7 @@ export function MusicPlayer({ music }: MusicPlayerProps) {
       aria-label="Kontrol musik latar"
       className="fixed top-[calc(0.875rem+env(safe-area-inset-top))] right-[calc(0.875rem+env(safe-area-inset-right))] z-40 sm:top-5 sm:right-6"
     >
-      <div className="flex items-center gap-2 rounded-full border border-secondary/35 bg-background/90 p-1 shadow-subtle backdrop-blur-md sm:gap-2.5 sm:px-3 sm:py-1.5">
+      <div className="flex items-center gap-2 rounded-full border border-secondary/50 bg-background/90 p-1 shadow-[0_10px_28px_-8px_rgba(0,0,0,0.75),0_0_16px_-6px_rgba(198,167,123,0.22)] backdrop-blur-md sm:gap-2.5 sm:px-3 sm:py-1.5">
         {/* Play / Pause primary button */}
         <button
           type="button"

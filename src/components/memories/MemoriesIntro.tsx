@@ -3,12 +3,12 @@ import { staggerContainer, staggerItem } from '../../lib/animations'
 
 export function MemoriesIntro() {
   return (
-    <div className="editorial-container pt-12 pb-12 sm:pt-16 sm:pb-16 lg:pt-20 lg:pb-20">
+    <div className="editorial-container pt-18 pb-10 sm:pt-20 sm:pb-16 lg:pt-24 lg:pb-20">
       <motion.div
         variants={staggerContainer}
         initial="hidden"
         animate="visible"
-        className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-end lg:gap-12"
+        className="grid grid-cols-1 gap-6 sm:gap-8 lg:grid-cols-12 lg:items-end lg:gap-12"
       >
         <div className="lg:col-span-7">
           <motion.p variants={staggerItem} className="text-overline text-secondary">

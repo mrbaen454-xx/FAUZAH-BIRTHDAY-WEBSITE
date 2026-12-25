@@ -42,7 +42,7 @@ export function InteractiveEnvelope({
         {/* Envelope body */}
         <div
           style={{ perspective: '1200px' }}
-          className="relative overflow-hidden rounded-xs border border-secondary/35 bg-[#2A1720] px-5 py-12 shadow-editorial transition-transform duration-500 group-hover:-translate-y-1 sm:px-12 sm:py-24"
+          className="relative overflow-hidden rounded-xs border border-secondary/55 bg-[#2A1720] px-6 py-12 shadow-[0_26px_64px_-14px_rgba(0,0,0,0.88),0_0_32px_-8px_rgba(198,167,123,0.22)] transition-all duration-500 group-hover:-translate-y-1 group-hover:border-secondary/85 sm:px-12 sm:py-24"
         >
           <ShimmerGlow tone="gold" position="center" />
           <LuxuryCardFrame />

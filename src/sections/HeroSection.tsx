@@ -34,7 +34,7 @@ export function HeroSection({
   return (
     <section
       aria-labelledby="hero-heading"
-      className="relative flex min-h-full flex-col justify-between overflow-hidden bg-background py-6 sm:py-8 lg:py-10"
+      className="relative flex min-h-full flex-col justify-between overflow-hidden bg-background pt-5 pb-6 sm:pt-8 sm:pb-8 lg:py-10"
     >
       <BotanicalDecoration glowPosition="top-right" />
       <ShimmerGlow tone="gold" position="top-left" />
@@ -52,14 +52,18 @@ export function HeroSection({
         variants={fadeIn}
         initial="hidden"
         animate="visible"
-        className="editorial-container relative z-10 flex items-center justify-between gap-4 pb-6 pr-16 sm:pb-8 sm:pr-48"
+        className="editorial-container relative z-10 flex flex-wrap items-center justify-between gap-x-4 gap-y-1 pb-6 pr-16 sm:pb-8 sm:pr-48"
       >
-        <span className="text-overline text-foreground/85">Fauzah Lathifha</span>
-        <span className="text-overline text-secondary">Edisi · 26.12.26</span>
+        <span className="text-overline whitespace-nowrap text-foreground/85">
+          Fauzah Lathifha
+        </span>
+        <span className="text-overline whitespace-nowrap text-secondary">
+          Edisi · 26.12.26
+        </span>
       </motion.header>
 
       {/* Main asymmetric editorial composition */}
-      <div className="editorial-container relative z-10 my-auto grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-14">
+      <div className="editorial-container relative z-10 my-auto grid grid-cols-1 items-center gap-8 sm:gap-10 lg:grid-cols-12 lg:gap-14">
         <motion.div
           variants={staggerContainer}
           initial="hidden"
@@ -95,14 +99,14 @@ export function HeroSection({
 
           <motion.p
             variants={staggerItem}
-            className="text-body-lg editorial-reading mt-5 text-muted"
+            className="text-body-lg editorial-reading mt-4 text-muted sm:mt-5"
           >
             Hari ini adalah pengingat kecil betapa istimewanya dirimu. Sebuah
             hari untuk merayakanmu, kebaikan hatimu, dan segala hal indah yang
             menjadikanmu dirimu.
           </motion.p>
 
-          <motion.div variants={staggerItem} className="mt-8">
+          <motion.div variants={staggerItem} className="mt-7 sm:mt-8">
             <motion.button
               type="button"
               onClick={onBeginStory}
@@ -134,10 +138,10 @@ export function HeroSection({
         >
           <ShimmerGlow tone="gold" position="center" />
           <figure className="relative z-10 mx-auto w-full max-w-[17rem] sm:max-w-sm lg:max-w-none">
-            <div className="relative rounded-xs border border-secondary/35 bg-surface p-3.5 shadow-editorial sm:p-5">
+            <div className="relative rounded-xs border border-secondary/55 bg-surface p-3.5 shadow-[0_24px_60px_-14px_rgba(0,0,0,0.85),0_0_28px_-8px_rgba(198,167,123,0.22)] sm:p-5">
               <LuxuryCardFrame doubleBorder={false} />
               {imageSrc ? (
-                <div className="relative flex w-full items-center justify-center overflow-hidden border border-secondary/25 bg-background/70">
+                <div className="relative flex w-full items-center justify-center overflow-hidden border border-secondary/45 bg-background/70">
                   <img
                     src={imageSrc}
                     alt="Fauzah Lathifha"
@@ -189,10 +193,10 @@ export function HeroSection({
         variants={fadeIn}
         initial="hidden"
         animate="visible"
-        className="editorial-container relative z-10 pt-6 sm:pt-8"
+        className="editorial-container relative z-10 pt-7 sm:pt-8"
       >
         <div className="editorial-divider mb-4" />
-        <p className="text-overline text-[0.6875rem] text-muted">
+        <p className="text-overline text-[0.65rem] leading-relaxed text-muted sm:text-[0.6875rem]">
           Kisah Cinta Sinematik · Buka halaman berikutnya untuk memulai
         </p>
       </motion.div>

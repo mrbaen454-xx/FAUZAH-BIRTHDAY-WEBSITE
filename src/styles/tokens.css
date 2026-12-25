@@ -48,7 +48,7 @@
   --container-max: 75rem;
   --content-max: 64rem;
   --reading-max: 40rem;
-  --page-padding-x: clamp(1.25rem, 4vw, 3rem);
+  --page-padding-x: clamp(1.5rem, 5.5vw, 3.5rem);
   --section-space-sm: clamp(3.5rem, 6vw, 5rem);
   --section-space-md: clamp(5rem, 8vw, 7.5rem);
   --section-space-lg: clamp(6.5rem, 10vw, 9.5rem);

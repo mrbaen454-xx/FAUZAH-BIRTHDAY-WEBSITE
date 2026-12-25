@@ -74,7 +74,7 @@ export function CursorPetalTrail() {
             height: particle.size * 1.3,
             transform: `translate(-50%, -50%) rotate(${particle.rotation}deg)`,
           }}
-          className="absolute animate-[fadeTrail_750ms_ease-out_forwards] rounded-full bg-secondary/45 shadow-[0_0_8px_rgba(198,167,123,0.35)]"
+          className="absolute animate-[fadeTrail_750ms_ease-out_forwards] rounded-full bg-secondary/80 shadow-[0_0_12px_rgba(198,167,123,0.65)]"
         />
       ))}
     </div>

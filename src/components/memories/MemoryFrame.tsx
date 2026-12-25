@@ -31,10 +31,10 @@ export function MemoryFrame({
         aria-label={`Lihat Bingkai ${memory.frameNumber} dari ${String(TOTAL_MEMORY_FRAMES).padStart(2, '0')}: ${memory.caption}`}
         className="block w-full cursor-pointer touch-manipulation text-left transition-transform duration-200 active:scale-[0.995] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-secondary"
       >
-        <div className="relative rounded-xs border border-secondary/25 bg-surface p-2 shadow-soft transition-colors duration-500 group-hover:border-secondary/50 sm:p-3">
+        <div className="relative rounded-xs border border-secondary/45 bg-surface p-2 shadow-[0_18px_46px_-14px_rgba(0,0,0,0.75),0_0_20px_-8px_rgba(198,167,123,0.16)] transition-all duration-500 group-hover:border-secondary/85 group-hover:shadow-[0_22px_54px_-12px_rgba(0,0,0,0.85),0_0_28px_-6px_rgba(198,167,123,0.3)] sm:p-3">
           <LuxuryCardFrame doubleBorder={false} />
           <div
-            className={`relative w-full overflow-hidden border border-border/80 bg-background ${aspectClassName}`}
+            className={`relative w-full overflow-hidden border border-secondary/30 bg-background ${aspectClassName}`}
           >
           {!imageError ? (
             <>
@@ -53,7 +53,7 @@ export function MemoryFrame({
                 aria-hidden="true"
                 style={{
                   background:
-                    'radial-gradient(circle at 50% 35%, rgba(198, 167, 123, 0.16) 0%, rgba(56, 33, 43, 0.14) 55%, rgba(17, 16, 19, 0.25) 100%)',
+                    'radial-gradient(circle at 50% 35%, rgba(198, 167, 123, 0.24) 0%, rgba(94, 35, 46, 0.16) 55%, rgba(17, 16, 19, 0.28) 100%)',
                 }}
                 className="pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-500 group-hover:opacity-100"
               />
@@ -85,11 +85,11 @@ export function MemoryFrame({
         </div>
       </button>
 
-      <figcaption className="mt-3 flex items-baseline justify-between gap-4 px-0.5">
-        <span className="font-display text-lg text-foreground sm:text-xl">
+      <figcaption className="mt-3 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 px-0.5">
+        <span className="font-display text-lg leading-snug text-foreground sm:text-xl">
           {memory.caption}
         </span>
-        <span className="text-overline shrink-0 text-[0.6875rem] text-secondary/85">
+        <span className="text-overline shrink-0 text-[0.65rem] text-secondary/85 sm:text-[0.6875rem]">
           Bingkai {memory.frameNumber} / {String(TOTAL_MEMORY_FRAMES).padStart(2, '0')}
         </span>
       </figcaption>
